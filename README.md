@@ -4,15 +4,6 @@
 
 <img width="1365" height="582" alt="image" src="https://github.com/user-attachments/assets/cec2be8e-6130-4eba-9f10-a351fc292810" />
 
-##  Table of Contents
-
-* [Features](https://www.google.com/search?q=%23-features)
-* [Technologies Used](https://www.google.com/search?q=%23-technologies-used)
-* [Project Structure](https://www.google.com/search?q=%23-project-structure)
-* [Installation & Usage](https://www.google.com/search?q=%23-installation--usage)
-* [Screenshots](https://www.google.com/search?q=%23-screenshots)
-* [Future Scope](https://www.google.com/search?q=%23-future-scope)
-
 ##  Features
 
 * **Responsive Design:** Fully responsive layout that adapts to mobile, tablet, and desktop screens using **Bootstrap 5** and CSS Grid.
@@ -64,14 +55,6 @@ Shopex/
 
 ```
 
-##  Installation & Usage
-
-Since this is a static frontend project, no backend server or package installation is required.
-
-1. **Clone or Download** this repository.
-2. Navigate to the project folder.
-3. Double-click on **`assignmenta1.html`** to open the website in your default web browser.
-4. Navigate through the menu to view different categories.
 
 ##  Screenshots
 
